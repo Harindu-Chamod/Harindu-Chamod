@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Harindu Chamod! 👋
 
-<!--
-**Harindu-Chamod/Harindu-Chamod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Science & Management Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in data analysis, data visualization, and transforming raw data into meaningful insights that support better decision-making.
+
+### 🎯 Career Goal
+My goal is to become a professional Data Analyst by developing technical skills and gaining practical experience through real-world projects.
+
+### 📚 Currently Learning
+- Microsoft Excel
+- SQL
+- Python
+- Power BI
+- Statistics
+- Data Visualization
+
+### 💡 Areas of Interest
+- Data Analysis
+- Business Intelligence
+- Data Cleaning
+- Data Visualization
+- Business Decision-Making
+
+### 🤝 Connect With Me
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/harindu-chamod-45aa15370/)
+
+---
+
+*Thank you for visiting my profile!*
