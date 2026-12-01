@@ -12,9 +12,9 @@ My goal is to become a professional Data Analyst by developing technical skills 
 ### 📚 Currently Learning
 - Microsoft Excel
 - SQL
-- Python
-- Power BI
 - Statistics
+- Power BI
+- Python
 - Data Visualization
 
 ### 💡 Areas of Interest
